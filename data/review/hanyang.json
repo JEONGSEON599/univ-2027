@@ -1,0 +1,146 @@
+{
+  "univ": "한양대학교",
+  "source": {
+    "file": "hanyang_2027_yogang.pdf",
+    "pages": "38-40 (PDF p.45-47)"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-11T00:50:18.800Z",
+  "gemini": {
+    "natWeights": {
+      "kor": 25,
+      "math": 40,
+      "eng": 10,
+      "inq": 25
+    },
+    "natPoints": {
+      "kor": 225,
+      "math": 360,
+      "eng": 90,
+      "inq": 225,
+      "total": 900
+    },
+    "engScoreNat": [
+      100,
+      98,
+      94,
+      88,
+      80,
+      70,
+      58,
+      44,
+      28
+    ],
+    "histFullUntilGradeNat": 4,
+    "histDeductPerGrade": 0.1,
+    "scaleMax": 1000,
+    "_evidence": {
+      "natWeights": "[PDF 16쪽] 1. <가/나/다>군 수능 영역별 반영비율(%) 자연계열 국어 25, 수학 40, 영어 10, 탐구 25 / [PDF 45쪽] 가. 자연계 국어 25%, 수학 40%, 영어 10%, 탐구 25%",
+      "natPoints": "[PDF 45쪽] 가. 자연계 <가/나>군 일반전형 국어 225, 수학 360, 영어 90, 탐구(사탐/과탐) 225, 총점 900",
+      "engScoreNat": "[PDF 47쪽] 가. 영어 반영방법 자연 [영어 10%] 등급별 점수 1등급 100, 2등급 98, 3등급 94, 4등급 88, 5등급 80, 6등급 70, 7등급 58, 8등급 44, 9등급 28",
+      "histFullUntilGradeNat": "[PDF 47쪽] 나. 한국사 반영방법 자연계열 1~4등급: 4등급까지 만점 처리",
+      "histDeductPerGrade": "[PDF 47쪽] 나. 한국사 반영방법 자연계열 4등급 미만: 1등급당 0.1점씩 감점 처리",
+      "scaleMax": "[PDF 47쪽] 본교 수능 산출점수 만점인 1,000점"
+    }
+  },
+  "rows": [
+    {
+      "key": "natWeights.kor",
+      "claude": 25,
+      "gemini": 25,
+      "match": true
+    },
+    {
+      "key": "natWeights.math",
+      "claude": 40,
+      "gemini": 40,
+      "match": true
+    },
+    {
+      "key": "natWeights.eng",
+      "claude": 10,
+      "gemini": 10,
+      "match": true
+    },
+    {
+      "key": "natWeights.inq",
+      "claude": 25,
+      "gemini": 25,
+      "match": true
+    },
+    {
+      "key": "natPoints.kor",
+      "claude": 225,
+      "gemini": 225,
+      "match": true
+    },
+    {
+      "key": "natPoints.math",
+      "claude": 360,
+      "gemini": 360,
+      "match": true
+    },
+    {
+      "key": "natPoints.eng",
+      "claude": 90,
+      "gemini": 90,
+      "match": true
+    },
+    {
+      "key": "natPoints.inq",
+      "claude": 225,
+      "gemini": 225,
+      "match": true
+    },
+    {
+      "key": "natPoints.total",
+      "claude": 900,
+      "gemini": 900,
+      "match": true
+    },
+    {
+      "key": "engScoreNat",
+      "claude": [
+        100,
+        98,
+        94,
+        88,
+        80,
+        70,
+        58,
+        44,
+        28
+      ],
+      "gemini": [
+        100,
+        98,
+        94,
+        88,
+        80,
+        70,
+        58,
+        44,
+        28
+      ],
+      "match": true
+    },
+    {
+      "key": "histFullUntilGradeNat",
+      "claude": 4,
+      "gemini": 4,
+      "match": true
+    },
+    {
+      "key": "histDeductPerGrade",
+      "claude": 0.1,
+      "gemini": 0.1,
+      "match": true
+    },
+    {
+      "key": "scaleMax",
+      "claude": 1000,
+      "gemini": 1000,
+      "match": true
+    }
+  ]
+}

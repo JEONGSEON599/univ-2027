@@ -1,0 +1,15 @@
+{
+  "_note": "원본 PDF는 저작권 문제로 저장소에 넣지 않습니다. 아래 주소에서 data/raw/ 에 내려받은 뒤 `python -I scripts/extract_text.py data/raw data/text` 로 텍스트를 추출하세요. 대학 입학처 원문과 반드시 대조하세요.",
+  "base": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/{대학명}/{파일명}",
+  "files": {
+    "snu_2027_yogang.pdf": "서울대학교/서울대학교_2027학년도_정시모집요강.pdf",
+    "yonsei_2027_yogang.pdf": "연세대학교/연세대학교_2027학년도_정시모집요강.pdf",
+    "korea_2027_yogang.pdf": "고려대학교/고려대학교_2027학년도_정시모집요강.pdf",
+    "sogang_2027_yogang.pdf": "서강대학교/서강대학교_2027학년도_정시모집요강.pdf",
+    "skku_2027_yogang.pdf": "성균관대학교/성균관대학교_2027학년도_정시모집요강.pdf",
+    "hanyang_2027_yogang.pdf": "한양대학교/한양대학교_2027학년도_정시모집요강.pdf",
+    "sogang_2026_result.pdf": "서강대학교/서강대학교_2026학년도_정시입시결과.pdf",
+    "hanyang_2026_result.pdf": "한양대학교/한양대학교_2026학년도_정시입시결과.pdf"
+  },
+  "adiga": "https://www.adiga.kr > 대학정보 > (대학) > 평가기준 및 입시결과 > Ⅳ. 수능위주전형 > 2026학년도 전형 결과"
+}

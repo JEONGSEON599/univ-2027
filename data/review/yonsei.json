@@ -1,0 +1,155 @@
+{
+  "univ": "연세대학교",
+  "source": {
+    "file": "yonsei_2027_yogang.pdf",
+    "pages": "17-20 (PDF p.23-26)"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-11T00:48:05.215Z",
+  "gemini": {
+    "korWeight": 1,
+    "mathWeight": 1.5,
+    "inqWeight": 1.5,
+    "inqUses": "변환점수",
+    "sciBonusRate": 0.03,
+    "engScore": [
+      100,
+      95,
+      87.5,
+      75,
+      60,
+      40,
+      25,
+      12.5,
+      5
+    ],
+    "histDeduct": [
+      0,
+      0,
+      0,
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "rawMax": 900,
+    "finalMaxNonMed": 950,
+    "finalMaxMed": 900,
+    "_evidence": {
+      "korWeight": "국어, 수학: 수능 성적표 상의 표준점수를 반영 / 유형 Ⅱ 국어 200",
+      "mathWeight": "유형 Ⅱ(자연)의 수학은 표준점수 200점에 3/2을 곱하여 300점 만점으로 반영",
+      "inqWeight": "유형 Ⅱ(자연)의 탐구영역은 2개 과목 변환점수 총점 200점에 3/2을 곱하여 300점 만점으로 반영",
+      "inqUses": "수능 성적표 상의 백분위를 활용하여 우리대학교가 자체적으로 산출한 ｢변환점수｣를 반영",
+      "sciBonusRate": "과학탐구 과목 응시 시 해당과목의 탐구변환점수에 3% 가산점 추가",
+      "engScore": "ⓒ 영어 등급별 반영점수 100 95 87.5 75 60 40 25 12.5 5",
+      "histDeduct": "1) 한국사 감점 0 0 0 0 0.2 0.4 0.6 0.8 1.0",
+      "rawMax": "유형 Ⅱ 국어 200, 수학 300, 영어 100, 탐구 300 / (총점×950/900)",
+      "finalMaxNonMed": "유형 Ⅱ [자연(의예 제외)] 반영점수 950 (총점×950/900)",
+      "finalMaxMed": "유형 Ⅱ (의예) 반영점수 900"
+    }
+  },
+  "rows": [
+    {
+      "key": "korWeight",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "mathWeight",
+      "claude": 1.5,
+      "gemini": 1.5,
+      "match": true
+    },
+    {
+      "key": "inqWeight",
+      "claude": 1.5,
+      "gemini": 1.5,
+      "match": true
+    },
+    {
+      "key": "inqUses",
+      "claude": "백분위 기반 자체 변환점수",
+      "gemini": "변환점수",
+      "match": false
+    },
+    {
+      "key": "sciBonusRate",
+      "claude": 0.03,
+      "gemini": 0.03,
+      "match": true
+    },
+    {
+      "key": "engScore",
+      "claude": [
+        100,
+        95,
+        87.5,
+        75,
+        60,
+        40,
+        25,
+        12.5,
+        5
+      ],
+      "gemini": [
+        100,
+        95,
+        87.5,
+        75,
+        60,
+        40,
+        25,
+        12.5,
+        5
+      ],
+      "match": true
+    },
+    {
+      "key": "histDeduct",
+      "claude": [
+        0,
+        0,
+        0,
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "gemini": [
+        0,
+        0,
+        0,
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "match": true
+    },
+    {
+      "key": "rawMax",
+      "claude": 900,
+      "gemini": 900,
+      "match": true
+    },
+    {
+      "key": "finalMaxNonMed",
+      "claude": 950,
+      "gemini": 950,
+      "match": true
+    },
+    {
+      "key": "finalMaxMed",
+      "claude": 900,
+      "gemini": 900,
+      "match": true
+    }
+  ]
+}

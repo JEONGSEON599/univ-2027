@@ -1,0 +1,147 @@
+{
+  "univ": "고려대학교",
+  "source": {
+    "file": "korea_2027_yogang.pdf",
+    "pages": "15-16"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-11T00:48:36.650Z",
+  "gemini": {
+    "korWeight": 1,
+    "mathWeight": 1.2,
+    "inqWeight": 1,
+    "inqUses": "변환점수",
+    "sciBonusRate": 0.03,
+    "denominator": 640,
+    "scale": 1000,
+    "engDeduct": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24
+    ],
+    "histDeduct": [
+      0,
+      0,
+      0,
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      2
+    ],
+    "_evidence": {
+      "korWeight": "의학, 자연 (가정교육과, 간호학과 제외) 국어: 표준점수 (200)",
+      "mathWeight": "의학, 자연 (가정교육과, 간호학과 제외) 수학: 표준점수 X 1.2 (240)",
+      "inqWeight": "의학, 자연 (가정교육과, 간호학과 제외) 탐구: 변환 점수의 합 (200)",
+      "inqUses": "탐구 : 변환점수는 본 대학교에서 백분위를 활용하여 산출함",
+      "sciBonusRate": "자연계열 및 의학과 지원자가 과학탐구에 응시하는 경우 해당 과목 변환점수에 각 3%의 가산점을 추가함",
+      "denominator": "의학, 자연 (가정교육과, 간호학과 제외) 반영 영역의 합계 640",
+      "scale": "× 1,000 - 영어 감점 - 한국사 감점 및 일반 인문, 자연(사이버국방학과 제외) 수능 100% (1,000점)",
+      "engDeduct": "영어 등급별 감점: 0 3 6 9 12 15 18 21 24",
+      "histDeduct": "한국사 등급별 감점: 0 0 0 0 0.2 0.4 0.6 0.8 2.0"
+    }
+  },
+  "rows": [
+    {
+      "key": "korWeight",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "mathWeight",
+      "claude": 1.2,
+      "gemini": 1.2,
+      "match": true
+    },
+    {
+      "key": "inqWeight",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "inqUses",
+      "claude": "백분위 기반 자체 변환점수",
+      "gemini": "변환점수",
+      "match": false
+    },
+    {
+      "key": "sciBonusRate",
+      "claude": 0.03,
+      "gemini": 0.03,
+      "match": true
+    },
+    {
+      "key": "denominator",
+      "claude": 640,
+      "gemini": 640,
+      "match": true
+    },
+    {
+      "key": "scale",
+      "claude": 1000,
+      "gemini": 1000,
+      "match": true
+    },
+    {
+      "key": "engDeduct",
+      "claude": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+      ],
+      "gemini": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+      ],
+      "match": true
+    },
+    {
+      "key": "histDeduct",
+      "claude": [
+        0,
+        0,
+        0,
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        2
+      ],
+      "gemini": [
+        0,
+        0,
+        0,
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        2
+      ],
+      "match": true
+    }
+  ]
+}

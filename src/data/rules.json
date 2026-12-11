@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "description": "2027학년도 정시 일반전형 자연계열 수능 환산 규칙 (요강 원문에서 추출, Claude 1차 추출본)",
+    "extractedAt": "2026-12-11",
+    "gradeArrays": "배열 index 0 = 1등급 ... index 8 = 9등급"
+  },
+  "snu": {
+    "name": "서울대학교",
+    "source": { "file": "snu_2027_yogang.pdf", "pages": "25-26, 75" },
+    "korWeight": 1,
+    "mathWeight": 1.2,
+    "inqWeight": 0.8,
+    "inqUses": "표준점수",
+    "engDeduct": [0, 0.5, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0],
+    "histDeduct": [0, 0, 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4],
+    "sciAdjust": { "I+I": 0, "I+II": 3, "II+II": 5 },
+    "mathAllowed": ["미적분", "기하"],
+    "inqRequiredArea": "과탐",
+    "iPlusIIMustDifferField": true,
+    "type1RequiresOneOf": ["물리학Ⅰ", "물리학Ⅱ", "화학Ⅰ", "화학Ⅱ"],
+    "scaleMax": 600
+  },
+  "yonsei": {
+    "name": "연세대학교",
+    "source": { "file": "yonsei_2027_yogang.pdf", "pages": "17-20 (PDF p.23-26)" },
+    "korWeight": 1,
+    "mathWeight": 1.5,
+    "inqWeight": 1.5,
+    "inqUses": "백분위 기반 자체 변환점수",
+    "sciBonusRate": 0.03,
+    "engScore": [100, 95, 87.5, 75, 60, 40, 25, 12.5, 5],
+    "histDeduct": [0, 0, 0, 0, 0.2, 0.4, 0.6, 0.8, 1.0],
+    "rawMax": 900,
+    "finalMaxNonMed": 950,
+    "finalMaxMed": 900
+  },
+  "korea": {
+    "name": "고려대학교",
+    "source": { "file": "korea_2027_yogang.pdf", "pages": "15-16" },
+    "korWeight": 1,
+    "mathWeight": 1.2,
+    "inqWeight": 1,
+    "inqUses": "백분위 기반 자체 변환점수",
+    "sciBonusRate": 0.03,
+    "denominator": 640,
+    "scale": 1000,
+    "engDeduct": [0, 3, 6, 9, 12, 15, 18, 21, 24],
+    "histDeduct": [0, 0, 0, 0, 0.2, 0.4, 0.6, 0.8, 2.0]
+  },
+  "sogang": {
+    "name": "서강대학교",
+    "source": { "file": "sogang_2027_yogang.pdf", "pages": "34-35" },
+    "typeA": { "kor": 1.1, "math": 1.3, "inq": 0.6 },
+    "typeB": { "kor": 1.3, "math": 1.1, "inq": 0.6 },
+    "inqUses": "백분위 기반 자체 변환표준점수",
+    "engScore": [100, 99.5, 98.5, 97, 95, 92.5, 89.5, 86, 82],
+    "histScore": [10, 10, 10, 10, 9.5, 9.0, 8.5, 8.0, 7.5],
+    "roundDigits": 2,
+    "scaleMax": 710
+  },
+  "skku": {
+    "name": "성균관대학교",
+    "source": { "file": "skku_2027_yogang.pdf", "pages": "21-22 (PDF p.27-28)" },
+    "histDeduct": [0, 0, 0, 0, 1, 2, 5, 10, 20],
+    "sciBonusMaxRate": 0.05,
+    "calcBonusMaxRate": 0.03,
+    "variants": {
+      "ga_nat": { "basis": "표준점수", "kor": 15, "best": { "areas": ["math", "inq"], "weights": [40, 30] }, "eng": 15, "inqCount": 2 },
+      "ga_med": { "basis": "표준점수", "kor": 30, "math": 30, "inq": 20, "eng": 20, "inqCount": 2 },
+      "na_45_30": { "basis": "백분위", "best": { "areas": ["kor", "math"], "weights": [45, 30] }, "inq": 15, "eng": 10, "inqCount": 2 },
+      "na_35_30": { "basis": "백분위", "best": { "areas": ["kor", "math"], "weights": [35, 30] }, "inq": 15, "eng": 20, "inqCount": 2 },
+      "da_45_35": { "basis": "표준점수", "best": { "areas": ["kor", "math"], "weights": [45, 35] }, "inq": 10, "eng": 10, "inqCount": 1 },
+      "da_35_30": { "basis": "표준점수", "best": { "areas": ["kor", "math"], "weights": [35, 30] }, "inq": 25, "eng": 10, "inqCount": 1 }
+    },
+    "scaleMax": 1000
+  },
+  "hanyang": {
+    "name": "한양대학교",
+    "source": { "file": "hanyang_2027_yogang.pdf", "pages": "38-40 (PDF p.45-47)" },
+    "natWeights": { "kor": 25, "math": 40, "eng": 10, "inq": 25 },
+    "natPoints": { "kor": 225, "math": 360, "eng": 90, "inq": 225, "total": 900 },
+    "engScoreNat": [100, 98, 94, 88, 80, 70, 58, 44, 28],
+    "histFullUntilGradeNat": 4,
+    "histDeductPerGrade": 0.1,
+    "scaleMax": 1000
+  }
+}

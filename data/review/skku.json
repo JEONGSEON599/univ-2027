@@ -1,0 +1,444 @@
+{
+  "univ": "성균관대학교",
+  "source": {
+    "file": "skku_2027_yogang.pdf",
+    "pages": "21-22 (PDF p.27-28)"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-11T00:49:59.176Z",
+  "gemini": {
+    "histDeduct": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "sciBonusMaxRate": 0.05,
+    "calcBonusMaxRate": 0.03,
+    "variants": {
+      "ga_nat": {
+        "basis": "표준점수",
+        "kor": 15,
+        "best": {
+          "areas": [
+            "math",
+            "inq"
+          ],
+          "weights": [
+            40,
+            30
+          ]
+        },
+        "eng": 15,
+        "inqCount": 2
+      },
+      "ga_med": {
+        "basis": "표준점수",
+        "kor": 30,
+        "math": 30,
+        "inq": 20,
+        "eng": 20,
+        "inqCount": 2
+      },
+      "na_45_30": {
+        "basis": "백분위",
+        "best": {
+          "areas": [
+            "kor",
+            "math"
+          ],
+          "weights": [
+            45,
+            30
+          ]
+        },
+        "inq": 15,
+        "eng": 10,
+        "inqCount": 2
+      },
+      "na_35_30": {
+        "basis": "백분위",
+        "best": {
+          "areas": [
+            "kor",
+            "math"
+          ],
+          "weights": [
+            35,
+            30
+          ]
+        },
+        "inq": 15,
+        "eng": 20,
+        "inqCount": 2
+      },
+      "da_45_35": {
+        "basis": "표준점수",
+        "best": {
+          "areas": [
+            "kor",
+            "math"
+          ],
+          "weights": [
+            45,
+            35
+          ]
+        },
+        "inq": 10,
+        "eng": 10,
+        "inqCount": 1
+      },
+      "da_35_30": {
+        "basis": "표준점수",
+        "best": {
+          "areas": [
+            "kor",
+            "math"
+          ],
+          "weights": [
+            35,
+            30
+          ]
+        },
+        "inq": 25,
+        "eng": 10,
+        "inqCount": 1
+      }
+    },
+    "scaleMax": null,
+    "_evidence": {
+      "histDeduct": "한국사 등급별 감점 점수: 등급 1 2 3 4 5 6 7 8 9 / 감점 0 0 0 0 1 2 5 10 20 (가·나·다군 동일)",
+      "sciBonusMaxRate": "과학탐구 과목 선택자에게 가산점(최대 5%)을 부여할 수 있음",
+      "calcBonusMaxRate": "미적분 과목 선택자에게 가산점(최대 3%)을 부여할 수 있음",
+      "variants": "가군(표준점수, 탐구 2개 과목): 자연과학계열 등 15·우수한 영역 순 40, 30·15 / 의예과 30·30·20·20; 나군(백분위, 탐구 2개 과목): 공학계열 등 우수한 영역 순 45, 30·15·10 / 전자전기정보공학부 등 우수한 영역 순 35, 30·15·20; 다군(표준점수, 탐구 상위 1개 과목): 반도체융합공학과 등 우수한 영역 순 45, 35·10·10 / 배터리학과 등 우수한 영역 순 35, 30·25·10",
+      "scaleMax": "원문에 환산 총점 만점(scaleMax) 관련 기재 없음"
+    }
+  },
+  "rows": [
+    {
+      "key": "histDeduct",
+      "claude": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        5,
+        10,
+        20
+      ],
+      "gemini": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        5,
+        10,
+        20
+      ],
+      "match": true
+    },
+    {
+      "key": "sciBonusMaxRate",
+      "claude": 0.05,
+      "gemini": 0.05,
+      "match": true
+    },
+    {
+      "key": "calcBonusMaxRate",
+      "claude": 0.03,
+      "gemini": 0.03,
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.basis",
+      "claude": "표준점수",
+      "gemini": "표준점수",
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.kor",
+      "claude": 15,
+      "gemini": 15,
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.best.areas",
+      "claude": [
+        "math",
+        "inq"
+      ],
+      "gemini": [
+        "math",
+        "inq"
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.best.weights",
+      "claude": [
+        40,
+        30
+      ],
+      "gemini": [
+        40,
+        30
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.eng",
+      "claude": 15,
+      "gemini": 15,
+      "match": true
+    },
+    {
+      "key": "variants.ga_nat.inqCount",
+      "claude": 2,
+      "gemini": 2,
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.basis",
+      "claude": "표준점수",
+      "gemini": "표준점수",
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.kor",
+      "claude": 30,
+      "gemini": 30,
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.math",
+      "claude": 30,
+      "gemini": 30,
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.inq",
+      "claude": 20,
+      "gemini": 20,
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.eng",
+      "claude": 20,
+      "gemini": 20,
+      "match": true
+    },
+    {
+      "key": "variants.ga_med.inqCount",
+      "claude": 2,
+      "gemini": 2,
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.basis",
+      "claude": "백분위",
+      "gemini": "백분위",
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.best.areas",
+      "claude": [
+        "kor",
+        "math"
+      ],
+      "gemini": [
+        "kor",
+        "math"
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.best.weights",
+      "claude": [
+        45,
+        30
+      ],
+      "gemini": [
+        45,
+        30
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.inq",
+      "claude": 15,
+      "gemini": 15,
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.eng",
+      "claude": 10,
+      "gemini": 10,
+      "match": true
+    },
+    {
+      "key": "variants.na_45_30.inqCount",
+      "claude": 2,
+      "gemini": 2,
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.basis",
+      "claude": "백분위",
+      "gemini": "백분위",
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.best.areas",
+      "claude": [
+        "kor",
+        "math"
+      ],
+      "gemini": [
+        "kor",
+        "math"
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.best.weights",
+      "claude": [
+        35,
+        30
+      ],
+      "gemini": [
+        35,
+        30
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.inq",
+      "claude": 15,
+      "gemini": 15,
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.eng",
+      "claude": 20,
+      "gemini": 20,
+      "match": true
+    },
+    {
+      "key": "variants.na_35_30.inqCount",
+      "claude": 2,
+      "gemini": 2,
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.basis",
+      "claude": "표준점수",
+      "gemini": "표준점수",
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.best.areas",
+      "claude": [
+        "kor",
+        "math"
+      ],
+      "gemini": [
+        "kor",
+        "math"
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.best.weights",
+      "claude": [
+        45,
+        35
+      ],
+      "gemini": [
+        45,
+        35
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.inq",
+      "claude": 10,
+      "gemini": 10,
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.eng",
+      "claude": 10,
+      "gemini": 10,
+      "match": true
+    },
+    {
+      "key": "variants.da_45_35.inqCount",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.basis",
+      "claude": "표준점수",
+      "gemini": "표준점수",
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.best.areas",
+      "claude": [
+        "kor",
+        "math"
+      ],
+      "gemini": [
+        "kor",
+        "math"
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.best.weights",
+      "claude": [
+        35,
+        30
+      ],
+      "gemini": [
+        35,
+        30
+      ],
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.inq",
+      "claude": 25,
+      "gemini": 25,
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.eng",
+      "claude": 10,
+      "gemini": 10,
+      "match": true
+    },
+    {
+      "key": "variants.da_35_30.inqCount",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "scaleMax",
+      "claude": 1000,
+      "gemini": null,
+      "match": false
+    }
+  ]
+}

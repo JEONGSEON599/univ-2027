@@ -1,0 +1,211 @@
+{
+  "univ": "서울대학교",
+  "source": {
+    "file": "snu_2027_yogang.pdf",
+    "pages": "25-26, 75"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-11T00:47:07.783Z",
+  "gemini": {
+    "korWeight": 1,
+    "mathWeight": 1.2,
+    "inqWeight": 0.8,
+    "inqUses": "표준점수",
+    "engDeduct": [
+      0,
+      0.5,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "histDeduct": [
+      0,
+      0,
+      0,
+      0.4,
+      0.8,
+      1.2,
+      1.6,
+      2,
+      2.4
+    ],
+    "sciAdjust": {
+      "I+I": 0,
+      "I+II": 3,
+      "II+II": 5
+    },
+    "mathAllowed": [
+      "미적분",
+      "기하"
+    ],
+    "inqRequiredArea": "과학탐구",
+    "iPlusIIMustDifferField": true,
+    "type1RequiresOneOf": [
+      "물리학Ⅰ",
+      "물리학Ⅱ",
+      "화학Ⅰ",
+      "화학Ⅱ"
+    ],
+    "scaleMax": null,
+    "_evidence": {
+      "korWeight": "(1) 국어영역: 성적표에 기재된 표준점수 / 상대 반영비율 100",
+      "mathWeight": "(2) 수학영역: 성적표에 기재된 표준점수 × 1.2",
+      "inqWeight": "(3) 탐구(사회탐구/과학탐구/직업탐구)영역: 성적표에 기재된 과목별 표준점수의 합 × 0.8",
+      "inqUses": "성적표에 기재된 과목별 표준점수의 합 × 0.8",
+      "engDeduct": "(4) 영어영역: 1등급 감점 없음. 2등급부터 아래와 같이 차등 감점함 (0, 0.5, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0)",
+      "histDeduct": "(5) 한국사영역: 3등급 이내 감점 없음. 4등급부터 아래와 같이 차등 감점함 (0, 0, 0, 0.4, 0.8, 1.2, 1.6, 2.0, 2.4)",
+      "sciAdjust": "과학탐구 과목 응시 조합 Ⅰ+Ⅰ 없음, Ⅰ+Ⅱ 3, Ⅱ+Ⅱ 5",
+      "mathAllowed": "[수학 선택] 미적분, 기하 중 택1",
+      "inqRequiredArea": "[탐구 선택] 과학탐구 8과목 중 택2",
+      "iPlusIIMustDifferField": "단, Ⅰ+Ⅱ 조합으로 응시할 경우 서로 다른 분야의 과목을 응시해야 함",
+      "type1RequiresOneOf": "단, ‘물리학Ⅰ, 물리학Ⅱ, 화학Ⅰ, 화학Ⅱ’ 중 1개 과목 이상 반드시 응시해야 함",
+      "scaleMax": "원문에 1단계 수능 성적의 고정 만점 미기재 (표준점수·감점·조정점수를 모두 합산)"
+    }
+  },
+  "rows": [
+    {
+      "key": "korWeight",
+      "claude": 1,
+      "gemini": 1,
+      "match": true
+    },
+    {
+      "key": "mathWeight",
+      "claude": 1.2,
+      "gemini": 1.2,
+      "match": true
+    },
+    {
+      "key": "inqWeight",
+      "claude": 0.8,
+      "gemini": 0.8,
+      "match": true
+    },
+    {
+      "key": "inqUses",
+      "claude": "표준점수",
+      "gemini": "표준점수",
+      "match": true
+    },
+    {
+      "key": "engDeduct",
+      "claude": [
+        0,
+        0.5,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "gemini": [
+        0,
+        0.5,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "match": true
+    },
+    {
+      "key": "histDeduct",
+      "claude": [
+        0,
+        0,
+        0,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2,
+        2.4
+      ],
+      "gemini": [
+        0,
+        0,
+        0,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2,
+        2.4
+      ],
+      "match": true
+    },
+    {
+      "key": "sciAdjust.I+I",
+      "claude": 0,
+      "gemini": 0,
+      "match": true
+    },
+    {
+      "key": "sciAdjust.I+II",
+      "claude": 3,
+      "gemini": 3,
+      "match": true
+    },
+    {
+      "key": "sciAdjust.II+II",
+      "claude": 5,
+      "gemini": 5,
+      "match": true
+    },
+    {
+      "key": "mathAllowed",
+      "claude": [
+        "미적분",
+        "기하"
+      ],
+      "gemini": [
+        "미적분",
+        "기하"
+      ],
+      "match": true
+    },
+    {
+      "key": "inqRequiredArea",
+      "claude": "과탐",
+      "gemini": "과학탐구",
+      "match": false
+    },
+    {
+      "key": "iPlusIIMustDifferField",
+      "claude": true,
+      "gemini": true,
+      "match": true
+    },
+    {
+      "key": "type1RequiresOneOf",
+      "claude": [
+        "물리학Ⅰ",
+        "물리학Ⅱ",
+        "화학Ⅰ",
+        "화학Ⅱ"
+      ],
+      "gemini": [
+        "물리학Ⅰ",
+        "물리학Ⅱ",
+        "화학Ⅰ",
+        "화학Ⅱ"
+      ],
+      "match": true
+    },
+    {
+      "key": "scaleMax",
+      "claude": 600,
+      "gemini": null,
+      "match": false
+    }
+  ]
+}

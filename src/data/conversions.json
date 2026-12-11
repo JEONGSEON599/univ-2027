@@ -1,0 +1,11 @@
+{
+  "_meta": {
+    "description": "대학별 2027 탐구 변환(표준)점수표. 대학 공지 후 status를 official로 바꾸고 table을 채운다.",
+    "format": "table[과목명 또는 '*'(전 과목 공통)][백분위] = 변환점수"
+  },
+  "yonsei": { "status": "pending" },
+  "korea": { "status": "pending" },
+  "sogang": { "status": "pending" },
+  "skku": { "status": "pending" },
+  "hanyang": { "status": "pending" }
+}
