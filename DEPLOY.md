@@ -1,8 +1,8 @@
-# 무료 배포 가이드 (GitHub + Cloudflare Pages)
+# 무료 배포 가이드 (GitHub + Cloudflare Workers)
 
 이 사이트는 서버가 없는 정적 사이트입니다. 성적 계산은 모두 방문자 브라우저 안에서 이뤄집니다.
-GitHub에 코드를 올리고 Cloudflare Pages에 연결하면 `git push`할 때마다 자동으로 다시 배포되고,
-`https://<프로젝트명>.pages.dev` 주소로 무료로 공유할 수 있습니다. 비용은 0원이고 트래픽 한도도 사실상 없습니다.
+GitHub에 코드를 올리고 Cloudflare Workers에 연결하면 `git push`할 때마다 자동으로 다시 배포되고,
+`https://univ-2027.<계정>.workers.dev` 주소로 무료로 공유할 수 있습니다. 비용은 0원이고 트래픽 한도도 사실상 없습니다.
 
 ---
 
@@ -48,24 +48,25 @@ git push -u origin main
 > 대학 요강 원본 PDF(`data/raw/`)와 추출 텍스트(`data/text/`)는 저작물이라 `.gitignore`로 제외되어 있습니다.
 > 출처 주소는 `data/sources.json`에 있습니다.
 
-## 4. Cloudflare Pages 연결 (직접 하셔야 하는 단계)
+## 4. Cloudflare Workers 연결 (직접 하셔야 하는 단계)
+
+> 2026년부터 Cloudflare는 새 정적 사이트를 Pages가 아니라 **Workers**로 만들도록 안내합니다.
+> 저장소의 `wrangler.jsonc`가 "빌드 결과물 `dist/`를 정적 사이트로 올린다"는 설정이라, Workers로 만들어도 서버 코드 없이 똑같이 동작합니다.
 
 1. https://dash.cloudflare.com 에 로그인합니다.
-2. 왼쪽 메뉴 **Workers & Pages** → **Create** → **Pages** 탭 → **Connect to Git**을 누릅니다.
-3. **GitHub** 연결을 승인하고, `univ-2027` 저장소만 접근을 허용한 뒤 선택합니다.
-4. 빌드 설정을 입력합니다.
+2. **Workers & Pages** → **Create application** → **From Git repository** → **GitHub**을 고릅니다.
+3. GitHub 승인 화면에서 **Only select repositories** → `univ-2027`만 골라 **Install & Authorize**를 누릅니다.
+4. 저장소 `univ-2027`을 선택하고 설정을 확인합니다.
 
    | 항목 | 값 |
    |---|---|
-   | Project name | `univ-2027` (이 이름이 주소가 됨) |
-   | Production branch | `main` |
-   | Framework preset | `Vite` (또는 None) |
+   | Project name | `univ-2027` (`wrangler.jsonc`의 `name`과 같아야 함) |
    | Build command | `npm run build` |
-   | Build output directory | `dist` |
-   | 환경 변수 | `NODE_VERSION` = `22` |
+   | Deploy command | `npx wrangler deploy` (기본값) |
+   | 환경 변수 | `NODE_VERSION` = `22` (Build variables) |
 
-5. **Save and Deploy**를 누릅니다. 1~2분 뒤 `https://univ-2027.pages.dev` 주소가 생깁니다.
-   이름이 이미 쓰이고 있으면 `univ-2027-a1b.pages.dev`처럼 뒤에 임의 문자가 붙습니다. 원하는 주소를 쓰려면 6번의 개인 도메인을 연결하세요.
+5. **Deploy**를 누릅니다. 1~2분 뒤 `https://univ-2027.<계정 서브도메인>.workers.dev` 주소가 생깁니다.
+   계정 서브도메인은 처음 Workers를 쓸 때 Cloudflare가 정하라고 하며, **Settings → Domains & Routes**에서 확인할 수 있습니다.
 
 ## 5. 업데이트하는 방법 (매년, 또는 변환표 공개 시)
 
@@ -98,7 +99,7 @@ git push -u origin main
 ## 6. (선택) 개인 도메인 연결
 
 1. 도메인을 구매합니다(연 1~2만 원). Cloudflare Registrar에서 사면 원가에 살 수 있습니다.
-2. Pages 프로젝트 → **Custom domains** → **Set up a custom domain**에서 도메인을 입력합니다.
+2. Workers 프로젝트 → **Settings** → **Domains & Routes** → **Add** → **Custom domain**에서 도메인을 입력합니다.
 3. 도메인을 Cloudflare에서 샀다면 DNS가 자동으로 설정되고, 다른 곳에서 샀다면 안내에 따라 CNAME을 추가합니다.
 
 ## 7. 공유할 때 꼭 지킬 것
