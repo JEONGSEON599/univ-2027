@@ -11,5 +11,8 @@
     "sogang_2026_result.pdf": "서강대학교/서강대학교_2026학년도_정시입시결과.pdf",
     "hanyang_2026_result.pdf": "한양대학교/한양대학교_2026학년도_정시입시결과.pdf"
   },
-  "adiga": "https://www.adiga.kr > 대학정보 > (대학) > 평가기준 및 입시결과 > Ⅳ. 수능위주전형 > 2026학년도 전형 결과"
+  "adiga": "https://www.adiga.kr > 대학정보 > (대학) > 평가기준 및 입시결과 > Ⅳ. 수능위주전형 > 2026학년도 전형 결과",
+  "conversions": {
+    "yonsei_2027_conversion.pdf": "https://www2.yonsei.ac.kr/entrance/2027/jungsi/docu/2027ksat.pdf (2026-12-16 공지)"
+  }
 }

@@ -52,16 +52,27 @@ describe('서울대 (요강 p.25-26)', () => {
   });
 });
 
-describe('연세대 (요강 p.18)', () => {
-  it('자연(의예 제외): (국 + 수×1.5 + 과탐변환×1.03 합×1.5 + 영어) × 950/900 − 한국사', () => {
-    // 변환점수 미공개 → 표준점수 대체: (66+65)×1.03×1.5 = 202.395
-    // raw = 131 + 210 + 202.395 + 95 = 638.395 → ×950/900 = 673.86
-    const r = FORMULAS.yonsei(sample, { name: 't', group: '가' });
-    expect(r.score).toBe(673.86);
-    expect(r.estimated.length).toBe(1);
+describe('연세대 (2027 수능 성적 산출방법 2026-12-16, 유형Ⅱ)', () => {
+  it('공식 예시: 국131 수128 영2 한4 물Ⅰ 백89 화Ⅱ 백95 → 자연 651.3551 / 의예 617.0733', () => {
+    const s: ScoreInput = {
+      kor: { choice: '언어와 매체', std: 131, pct: 97, grade: 1 },
+      math: { choice: '미적분', std: 128, pct: 97, grade: 1 },
+      engGrade: 2,
+      histGrade: 4,
+      inq: [
+        { subject: '물리학Ⅰ', std: 63, pct: 89, grade: 2 },
+        { subject: '화학Ⅱ', std: 68, pct: 95, grade: 1 },
+      ],
+    };
+    const nat = FORMULAS.yonsei(s, { name: 't', group: '가' });
+    expect(nat.score).toBe(651.36);
+    expect(nat.estimated).toEqual([]);
+    expect(FORMULAS.yonsei(s, { name: 't', group: '가', variant: 'med' }).score).toBe(617.07);
   });
-  it('의예과는 900점 척도 그대로', () => {
-    expect(FORMULAS.yonsei(sample, { name: 't', group: '가', variant: 'med' }).score).toBe(638.4);
+  it('샘플 성적: 변환점수 96→66.25, 94→65.27 적용', () => {
+    // (66.25+65.27)×1.03×1.5 = 203.1984, raw = 131 + 210 + 203.1984 + 95 = 639.1984
+    expect(FORMULAS.yonsei(sample, { name: 't', group: '가' }).score).toBe(674.71);
+    expect(FORMULAS.yonsei(sample, { name: 't', group: '가', variant: 'med' }).score).toBe(639.2);
   });
 });
 

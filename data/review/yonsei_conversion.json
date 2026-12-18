@@ -1,0 +1,617 @@
+{
+  "univ": "연세대학교",
+  "source": {
+    "file": "yonsei_2027_conversion.pdf",
+    "pages": "5-6"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-18T00:08:04.014Z",
+  "rows": [
+    {
+      "key": "conversion.0",
+      "claude": 30.53,
+      "gemini": 30.53,
+      "match": true
+    },
+    {
+      "key": "conversion.1",
+      "claude": 32.59,
+      "gemini": 32.59,
+      "match": true
+    },
+    {
+      "key": "conversion.2",
+      "claude": 33.53,
+      "gemini": 33.53,
+      "match": true
+    },
+    {
+      "key": "conversion.3",
+      "claude": 34.2,
+      "gemini": 34.2,
+      "match": true
+    },
+    {
+      "key": "conversion.4",
+      "claude": 34.84,
+      "gemini": 34.84,
+      "match": true
+    },
+    {
+      "key": "conversion.5",
+      "claude": 35.29,
+      "gemini": 35.29,
+      "match": true
+    },
+    {
+      "key": "conversion.6",
+      "claude": 35.72,
+      "gemini": 35.72,
+      "match": true
+    },
+    {
+      "key": "conversion.7",
+      "claude": 36.1,
+      "gemini": 36.1,
+      "match": true
+    },
+    {
+      "key": "conversion.8",
+      "claude": 36.45,
+      "gemini": 36.45,
+      "match": true
+    },
+    {
+      "key": "conversion.9",
+      "claude": 36.79,
+      "gemini": 36.79,
+      "match": true
+    },
+    {
+      "key": "conversion.10",
+      "claude": 37.09,
+      "gemini": 37.09,
+      "match": true
+    },
+    {
+      "key": "conversion.11",
+      "claude": 37.41,
+      "gemini": 37.41,
+      "match": true
+    },
+    {
+      "key": "conversion.12",
+      "claude": 37.7,
+      "gemini": 37.7,
+      "match": true
+    },
+    {
+      "key": "conversion.13",
+      "claude": 37.98,
+      "gemini": 37.98,
+      "match": true
+    },
+    {
+      "key": "conversion.14",
+      "claude": 38.27,
+      "gemini": 38.27,
+      "match": true
+    },
+    {
+      "key": "conversion.15",
+      "claude": 38.55,
+      "gemini": 38.55,
+      "match": true
+    },
+    {
+      "key": "conversion.16",
+      "claude": 38.8,
+      "gemini": 38.8,
+      "match": true
+    },
+    {
+      "key": "conversion.17",
+      "claude": 39.05,
+      "gemini": 39.05,
+      "match": true
+    },
+    {
+      "key": "conversion.18",
+      "claude": 39.31,
+      "gemini": 39.31,
+      "match": true
+    },
+    {
+      "key": "conversion.19",
+      "claude": 39.56,
+      "gemini": 39.56,
+      "match": true
+    },
+    {
+      "key": "conversion.20",
+      "claude": 39.83,
+      "gemini": 39.83,
+      "match": true
+    },
+    {
+      "key": "conversion.21",
+      "claude": 40.11,
+      "gemini": 40.11,
+      "match": true
+    },
+    {
+      "key": "conversion.22",
+      "claude": 40.37,
+      "gemini": 40.37,
+      "match": true
+    },
+    {
+      "key": "conversion.23",
+      "claude": 40.65,
+      "gemini": 40.65,
+      "match": true
+    },
+    {
+      "key": "conversion.24",
+      "claude": 40.94,
+      "gemini": 40.94,
+      "match": true
+    },
+    {
+      "key": "conversion.25",
+      "claude": 41.25,
+      "gemini": 41.25,
+      "match": true
+    },
+    {
+      "key": "conversion.26",
+      "claude": 41.56,
+      "gemini": 41.56,
+      "match": true
+    },
+    {
+      "key": "conversion.27",
+      "claude": 41.89,
+      "gemini": 41.89,
+      "match": true
+    },
+    {
+      "key": "conversion.28",
+      "claude": 42.19,
+      "gemini": 42.19,
+      "match": true
+    },
+    {
+      "key": "conversion.29",
+      "claude": 42.47,
+      "gemini": 42.47,
+      "match": true
+    },
+    {
+      "key": "conversion.30",
+      "claude": 42.76,
+      "gemini": 42.76,
+      "match": true
+    },
+    {
+      "key": "conversion.31",
+      "claude": 43.05,
+      "gemini": 43.05,
+      "match": true
+    },
+    {
+      "key": "conversion.32",
+      "claude": 43.34,
+      "gemini": 43.34,
+      "match": true
+    },
+    {
+      "key": "conversion.33",
+      "claude": 43.65,
+      "gemini": 43.65,
+      "match": true
+    },
+    {
+      "key": "conversion.34",
+      "claude": 43.98,
+      "gemini": 43.98,
+      "match": true
+    },
+    {
+      "key": "conversion.35",
+      "claude": 44.3,
+      "gemini": 44.3,
+      "match": true
+    },
+    {
+      "key": "conversion.36",
+      "claude": 44.62,
+      "gemini": 44.62,
+      "match": true
+    },
+    {
+      "key": "conversion.37",
+      "claude": 44.94,
+      "gemini": 44.94,
+      "match": true
+    },
+    {
+      "key": "conversion.38",
+      "claude": 45.25,
+      "gemini": 45.25,
+      "match": true
+    },
+    {
+      "key": "conversion.39",
+      "claude": 45.57,
+      "gemini": 45.57,
+      "match": true
+    },
+    {
+      "key": "conversion.40",
+      "claude": 45.94,
+      "gemini": 45.94,
+      "match": true
+    },
+    {
+      "key": "conversion.41",
+      "claude": 46.31,
+      "gemini": 46.31,
+      "match": true
+    },
+    {
+      "key": "conversion.42",
+      "claude": 46.68,
+      "gemini": 46.68,
+      "match": true
+    },
+    {
+      "key": "conversion.43",
+      "claude": 47.04,
+      "gemini": 47.04,
+      "match": true
+    },
+    {
+      "key": "conversion.44",
+      "claude": 47.4,
+      "gemini": 47.4,
+      "match": true
+    },
+    {
+      "key": "conversion.45",
+      "claude": 47.76,
+      "gemini": 47.76,
+      "match": true
+    },
+    {
+      "key": "conversion.46",
+      "claude": 48.09,
+      "gemini": 48.09,
+      "match": true
+    },
+    {
+      "key": "conversion.47",
+      "claude": 48.44,
+      "gemini": 48.44,
+      "match": true
+    },
+    {
+      "key": "conversion.48",
+      "claude": 48.8,
+      "gemini": 48.8,
+      "match": true
+    },
+    {
+      "key": "conversion.49",
+      "claude": 49.16,
+      "gemini": 49.16,
+      "match": true
+    },
+    {
+      "key": "conversion.50",
+      "claude": 49.57,
+      "gemini": 49.57,
+      "match": true
+    },
+    {
+      "key": "conversion.51",
+      "claude": 49.92,
+      "gemini": 49.92,
+      "match": true
+    },
+    {
+      "key": "conversion.52",
+      "claude": 50.32,
+      "gemini": 50.32,
+      "match": true
+    },
+    {
+      "key": "conversion.53",
+      "claude": 50.69,
+      "gemini": 50.69,
+      "match": true
+    },
+    {
+      "key": "conversion.54",
+      "claude": 51.07,
+      "gemini": 51.07,
+      "match": true
+    },
+    {
+      "key": "conversion.55",
+      "claude": 51.48,
+      "gemini": 51.48,
+      "match": true
+    },
+    {
+      "key": "conversion.56",
+      "claude": 51.89,
+      "gemini": 51.89,
+      "match": true
+    },
+    {
+      "key": "conversion.57",
+      "claude": 52.3,
+      "gemini": 52.3,
+      "match": true
+    },
+    {
+      "key": "conversion.58",
+      "claude": 52.74,
+      "gemini": 52.74,
+      "match": true
+    },
+    {
+      "key": "conversion.59",
+      "claude": 53.13,
+      "gemini": 53.13,
+      "match": true
+    },
+    {
+      "key": "conversion.60",
+      "claude": 53.53,
+      "gemini": 53.53,
+      "match": true
+    },
+    {
+      "key": "conversion.61",
+      "claude": 53.9,
+      "gemini": 53.9,
+      "match": true
+    },
+    {
+      "key": "conversion.62",
+      "claude": 54.28,
+      "gemini": 54.28,
+      "match": true
+    },
+    {
+      "key": "conversion.63",
+      "claude": 54.66,
+      "gemini": 54.66,
+      "match": true
+    },
+    {
+      "key": "conversion.64",
+      "claude": 55.01,
+      "gemini": 55.01,
+      "match": true
+    },
+    {
+      "key": "conversion.65",
+      "claude": 55.37,
+      "gemini": 55.37,
+      "match": true
+    },
+    {
+      "key": "conversion.66",
+      "claude": 55.73,
+      "gemini": 55.73,
+      "match": true
+    },
+    {
+      "key": "conversion.67",
+      "claude": 56.08,
+      "gemini": 56.08,
+      "match": true
+    },
+    {
+      "key": "conversion.68",
+      "claude": 56.43,
+      "gemini": 56.43,
+      "match": true
+    },
+    {
+      "key": "conversion.69",
+      "claude": 56.75,
+      "gemini": 56.75,
+      "match": true
+    },
+    {
+      "key": "conversion.70",
+      "claude": 57.1,
+      "gemini": 57.1,
+      "match": true
+    },
+    {
+      "key": "conversion.71",
+      "claude": 57.45,
+      "gemini": 57.45,
+      "match": true
+    },
+    {
+      "key": "conversion.72",
+      "claude": 57.81,
+      "gemini": 57.81,
+      "match": true
+    },
+    {
+      "key": "conversion.73",
+      "claude": 58.18,
+      "gemini": 58.18,
+      "match": true
+    },
+    {
+      "key": "conversion.74",
+      "claude": 58.52,
+      "gemini": 58.52,
+      "match": true
+    },
+    {
+      "key": "conversion.75",
+      "claude": 58.82,
+      "gemini": 58.82,
+      "match": true
+    },
+    {
+      "key": "conversion.76",
+      "claude": 59.12,
+      "gemini": 59.12,
+      "match": true
+    },
+    {
+      "key": "conversion.77",
+      "claude": 59.39,
+      "gemini": 59.39,
+      "match": true
+    },
+    {
+      "key": "conversion.78",
+      "claude": 59.68,
+      "gemini": 59.68,
+      "match": true
+    },
+    {
+      "key": "conversion.79",
+      "claude": 59.97,
+      "gemini": 59.97,
+      "match": true
+    },
+    {
+      "key": "conversion.80",
+      "claude": 60.27,
+      "gemini": 60.27,
+      "match": true
+    },
+    {
+      "key": "conversion.81",
+      "claude": 60.57,
+      "gemini": 60.57,
+      "match": true
+    },
+    {
+      "key": "conversion.82",
+      "claude": 60.85,
+      "gemini": 60.85,
+      "match": true
+    },
+    {
+      "key": "conversion.83",
+      "claude": 61.18,
+      "gemini": 61.18,
+      "match": true
+    },
+    {
+      "key": "conversion.84",
+      "claude": 61.5,
+      "gemini": 61.5,
+      "match": true
+    },
+    {
+      "key": "conversion.85",
+      "claude": 61.82,
+      "gemini": 61.82,
+      "match": true
+    },
+    {
+      "key": "conversion.86",
+      "claude": 62.13,
+      "gemini": 62.13,
+      "match": true
+    },
+    {
+      "key": "conversion.87",
+      "claude": 62.44,
+      "gemini": 62.44,
+      "match": true
+    },
+    {
+      "key": "conversion.88",
+      "claude": 62.76,
+      "gemini": 62.76,
+      "match": true
+    },
+    {
+      "key": "conversion.89",
+      "claude": 63.13,
+      "gemini": 63.13,
+      "match": true
+    },
+    {
+      "key": "conversion.90",
+      "claude": 63.53,
+      "gemini": 63.53,
+      "match": true
+    },
+    {
+      "key": "conversion.91",
+      "claude": 63.9,
+      "gemini": 63.9,
+      "match": true
+    },
+    {
+      "key": "conversion.92",
+      "claude": 64.35,
+      "gemini": 64.35,
+      "match": true
+    },
+    {
+      "key": "conversion.93",
+      "claude": 64.82,
+      "gemini": 64.82,
+      "match": true
+    },
+    {
+      "key": "conversion.94",
+      "claude": 65.27,
+      "gemini": 65.27,
+      "match": true
+    },
+    {
+      "key": "conversion.95",
+      "claude": 65.72,
+      "gemini": 65.72,
+      "match": true
+    },
+    {
+      "key": "conversion.96",
+      "claude": 66.25,
+      "gemini": 66.25,
+      "match": true
+    },
+    {
+      "key": "conversion.97",
+      "claude": 66.73,
+      "gemini": 66.73,
+      "match": true
+    },
+    {
+      "key": "conversion.98",
+      "claude": 67.26,
+      "gemini": 67.26,
+      "match": true
+    },
+    {
+      "key": "conversion.99",
+      "claude": 68.19,
+      "gemini": 68.19,
+      "match": true
+    },
+    {
+      "key": "conversion.100",
+      "claude": 69.24,
+      "gemini": 69.24,
+      "match": true
+    }
+  ]
+}
