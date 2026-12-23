@@ -76,15 +76,26 @@ describe('연세대 (2027 수능 성적 산출방법 2026-12-16, 유형Ⅱ)', ()
   });
 });
 
-describe('고려대 (요강 p.15-16)', () => {
-  it('(국 + 수×1.2 + 과탐변환×1.03 합) / 640 × 1000 − 영어감점 − 한국사감점', () => {
-    // (131 + 168 + 134.93) / 640 × 1000 = 678.016 − 3(영2) = 675.02
-    expect(FORMULAS.korea(sample, { name: 't', group: '가' }).score).toBe(675.02);
+describe('고려대 (2027 정시 수능 점수 산출 엑셀 2026-12-22)', () => {
+  it('공식 예시: 국139 수135 영2 한1 과탐 백83·96 → 자연 672.3791', () => {
+    const s: ScoreInput = {
+      ...sample,
+      kor: { ...sample.kor, std: 139 },
+      math: { ...sample.math, choice: '기하', std: 135 },
+      inq: [{ ...sample.inq[0], pct: 83 }, { ...sample.inq[1], pct: 96 }],
+    };
+    const r = FORMULAS.korea(s, { name: 't', group: '가' });
+    expect(r.score).toBe(672.38);
+    expect(r.estimated).toEqual([]);
+  });
+  it('샘플 성적: 변환점수 96→66.24, 94→65.26 적용', () => {
+    // (131 + 168 + 131.5×1.03) / 640 × 1000 − 3(영2) = 675.8203
+    expect(FORMULAS.korea(sample, { name: 't', group: '가' }).score).toBe(675.82);
   });
   it('사탐 응시자는 가산점 없음', () => {
     const s = { ...sample, inq: [{ ...sample.inq[0], subject: '경제' }, { ...sample.inq[1], subject: '세계사' }] as ScoreInput['inq'] };
-    // (131 + 168 + 131) / 640 × 1000 − 3 = 668.88
-    expect(FORMULAS.korea(s, { name: 't', group: '가' }).score).toBe(668.88);
+    // (131 + 168 + 131.5) / 640 × 1000 − 3 = 669.6562
+    expect(FORMULAS.korea(s, { name: 't', group: '가' }).score).toBe(669.66);
   });
 });
 
