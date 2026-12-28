@@ -64,13 +64,17 @@
     "histDeduct": [0, 0, 0, 0, 1, 2, 5, 10, 20],
     "sciBonusMaxRate": 0.05,
     "calcBonusMaxRate": 0.03,
+    "sciBonusRate": 0.03,
+    "engStd": [128.5, 127.5, 126, 117, 111, 95, 82, 71, 66],
+    "engPct": [100, 99, 98, 92, 88, 77, 69, 61, 58],
+    "inqPctWeights": [0.7, 0.3],
     "variants": {
-      "ga_nat": { "basis": "표준점수", "kor": 15, "best": { "areas": ["math", "inq"], "weights": [40, 30] }, "eng": 15, "inqCount": 2 },
-      "ga_med": { "basis": "표준점수", "kor": 30, "math": 30, "inq": 20, "eng": 20, "inqCount": 2 },
+      "ga_nat": { "basis": "표준점수", "inqTable": "skku_ga_var", "kor": 15, "best": { "areas": ["math", "inq"], "weights": [40, 30] }, "eng": 15, "inqCount": 2 },
+      "ga_med": { "basis": "표준점수", "inqTable": "skku_ga_fixed", "kor": 30, "math": 30, "inq": 20, "eng": 20, "inqCount": 2 },
       "na_45_30": { "basis": "백분위", "best": { "areas": ["kor", "math"], "weights": [45, 30] }, "inq": 15, "eng": 10, "inqCount": 2 },
       "na_35_30": { "basis": "백분위", "best": { "areas": ["kor", "math"], "weights": [35, 30] }, "inq": 15, "eng": 20, "inqCount": 2 },
-      "da_45_35": { "basis": "표준점수", "best": { "areas": ["kor", "math"], "weights": [45, 35] }, "inq": 10, "eng": 10, "inqCount": 1 },
-      "da_35_30": { "basis": "표준점수", "best": { "areas": ["kor", "math"], "weights": [35, 30] }, "inq": 25, "eng": 10, "inqCount": 1 }
+      "da_45_35": { "basis": "표준점수", "inqTable": "skku_da", "best": { "areas": ["kor", "math"], "weights": [45, 35] }, "inq": 10, "eng": 10, "inqCount": 1 },
+      "da_35_30": { "basis": "표준점수", "inqTable": "skku_da", "best": { "areas": ["kor", "math"], "weights": [35, 30] }, "inq": 25, "eng": 10, "inqCount": 1 }
     },
     "scaleMax": 1000
   },
@@ -80,6 +84,11 @@
     "natWeights": { "kor": 25, "math": 40, "eng": 10, "inq": 25 },
     "natPoints": { "kor": 225, "math": 360, "eng": 90, "inq": 225, "total": 900 },
     "engScoreNat": [100, 98, 94, 88, 80, 70, 58, 44, 28],
+    "stdMax": 139,
+    "inqTopWeight": 1.2,
+    "inqLowWeight": 0.8,
+    "inqMax": { "가": 69.24, "나": 70.74 },
+    "sciBonusRate": { "가": 0.01, "나": 0.03 },
     "histFullUntilGradeNat": 4,
     "histDeductPerGrade": 0.1,
     "scaleMax": 1000

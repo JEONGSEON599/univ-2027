@@ -1,0 +1,1283 @@
+{
+  "univ": "한양대학교",
+  "source": {
+    "file": "hanyang_2027_conversion.pdf",
+    "pages": "1, 4-5"
+  },
+  "model": "gemini-4-neon-high",
+  "checkedAt": "2026-12-28T00:49:07.602Z",
+  "rows": [
+    {
+      "key": "ga.0",
+      "claude": 45.42,
+      "gemini": 45.42,
+      "match": true
+    },
+    {
+      "key": "ga.1",
+      "claude": 46.71,
+      "gemini": 46.71,
+      "match": true
+    },
+    {
+      "key": "ga.2",
+      "claude": 47.4,
+      "gemini": 47.4,
+      "match": true
+    },
+    {
+      "key": "ga.3",
+      "claude": 47.87,
+      "gemini": 47.87,
+      "match": true
+    },
+    {
+      "key": "ga.4",
+      "claude": 48.3,
+      "gemini": 48.3,
+      "match": true
+    },
+    {
+      "key": "ga.5",
+      "claude": 48.6,
+      "gemini": 48.6,
+      "match": true
+    },
+    {
+      "key": "ga.6",
+      "claude": 48.89,
+      "gemini": 48.89,
+      "match": true
+    },
+    {
+      "key": "ga.7",
+      "claude": 49.14,
+      "gemini": 49.14,
+      "match": true
+    },
+    {
+      "key": "ga.8",
+      "claude": 49.37,
+      "gemini": 49.37,
+      "match": true
+    },
+    {
+      "key": "ga.9",
+      "claude": 49.6,
+      "gemini": 49.6,
+      "match": true
+    },
+    {
+      "key": "ga.10",
+      "claude": 49.8,
+      "gemini": 49.8,
+      "match": true
+    },
+    {
+      "key": "ga.11",
+      "claude": 50.01,
+      "gemini": 50.01,
+      "match": true
+    },
+    {
+      "key": "ga.12",
+      "claude": 50.2,
+      "gemini": 50.2,
+      "match": true
+    },
+    {
+      "key": "ga.13",
+      "claude": 50.39,
+      "gemini": 50.39,
+      "match": true
+    },
+    {
+      "key": "ga.14",
+      "claude": 50.58,
+      "gemini": 50.58,
+      "match": true
+    },
+    {
+      "key": "ga.15",
+      "claude": 50.77,
+      "gemini": 50.77,
+      "match": true
+    },
+    {
+      "key": "ga.16",
+      "claude": 50.94,
+      "gemini": 50.94,
+      "match": true
+    },
+    {
+      "key": "ga.17",
+      "claude": 51.11,
+      "gemini": 51.11,
+      "match": true
+    },
+    {
+      "key": "ga.18",
+      "claude": 51.28,
+      "gemini": 51.28,
+      "match": true
+    },
+    {
+      "key": "ga.19",
+      "claude": 51.45,
+      "gemini": 51.45,
+      "match": true
+    },
+    {
+      "key": "ga.20",
+      "claude": 51.63,
+      "gemini": 51.63,
+      "match": true
+    },
+    {
+      "key": "ga.21",
+      "claude": 51.82,
+      "gemini": 51.82,
+      "match": true
+    },
+    {
+      "key": "ga.22",
+      "claude": 51.99,
+      "gemini": 51.99,
+      "match": true
+    },
+    {
+      "key": "ga.23",
+      "claude": 52.18,
+      "gemini": 52.18,
+      "match": true
+    },
+    {
+      "key": "ga.24",
+      "claude": 52.37,
+      "gemini": 52.37,
+      "match": true
+    },
+    {
+      "key": "ga.25",
+      "claude": 52.58,
+      "gemini": 52.58,
+      "match": true
+    },
+    {
+      "key": "ga.26",
+      "claude": 52.79,
+      "gemini": 52.79,
+      "match": true
+    },
+    {
+      "key": "ga.27",
+      "claude": 53.01,
+      "gemini": 53.01,
+      "match": true
+    },
+    {
+      "key": "ga.28",
+      "claude": 53.21,
+      "gemini": 53.21,
+      "match": true
+    },
+    {
+      "key": "ga.29",
+      "claude": 53.4,
+      "gemini": 53.4,
+      "match": true
+    },
+    {
+      "key": "ga.30",
+      "claude": 53.59,
+      "gemini": 53.59,
+      "match": true
+    },
+    {
+      "key": "ga.31",
+      "claude": 53.78,
+      "gemini": 53.78,
+      "match": true
+    },
+    {
+      "key": "ga.32",
+      "claude": 53.97,
+      "gemini": 53.97,
+      "match": true
+    },
+    {
+      "key": "ga.33",
+      "claude": 54.18,
+      "gemini": 54.18,
+      "match": true
+    },
+    {
+      "key": "ga.34",
+      "claude": 54.4,
+      "gemini": 54.4,
+      "match": true
+    },
+    {
+      "key": "ga.35",
+      "claude": 54.61,
+      "gemini": 54.61,
+      "match": true
+    },
+    {
+      "key": "ga.36",
+      "claude": 54.82,
+      "gemini": 54.82,
+      "match": true
+    },
+    {
+      "key": "ga.37",
+      "claude": 55.03,
+      "gemini": 55.03,
+      "match": true
+    },
+    {
+      "key": "ga.38",
+      "claude": 55.24,
+      "gemini": 55.24,
+      "match": true
+    },
+    {
+      "key": "ga.39",
+      "claude": 55.45,
+      "gemini": 55.45,
+      "match": true
+    },
+    {
+      "key": "ga.40",
+      "claude": 55.7,
+      "gemini": 55.7,
+      "match": true
+    },
+    {
+      "key": "ga.41",
+      "claude": 55.95,
+      "gemini": 55.95,
+      "match": true
+    },
+    {
+      "key": "ga.42",
+      "claude": 56.2,
+      "gemini": 56.2,
+      "match": true
+    },
+    {
+      "key": "ga.43",
+      "claude": 56.44,
+      "gemini": 56.44,
+      "match": true
+    },
+    {
+      "key": "ga.44",
+      "claude": 56.68,
+      "gemini": 56.68,
+      "match": true
+    },
+    {
+      "key": "ga.45",
+      "claude": 56.92,
+      "gemini": 56.92,
+      "match": true
+    },
+    {
+      "key": "ga.46",
+      "claude": 57.14,
+      "gemini": 57.14,
+      "match": true
+    },
+    {
+      "key": "ga.47",
+      "claude": 57.37,
+      "gemini": 57.37,
+      "match": true
+    },
+    {
+      "key": "ga.48",
+      "claude": 57.61,
+      "gemini": 57.61,
+      "match": true
+    },
+    {
+      "key": "ga.49",
+      "claude": 57.85,
+      "gemini": 57.85,
+      "match": true
+    },
+    {
+      "key": "ga.50",
+      "claude": 58.12,
+      "gemini": 58.12,
+      "match": true
+    },
+    {
+      "key": "ga.51",
+      "claude": 58.35,
+      "gemini": 58.35,
+      "match": true
+    },
+    {
+      "key": "ga.52",
+      "claude": 58.62,
+      "gemini": 58.62,
+      "match": true
+    },
+    {
+      "key": "ga.53",
+      "claude": 58.87,
+      "gemini": 58.87,
+      "match": true
+    },
+    {
+      "key": "ga.54",
+      "claude": 59.12,
+      "gemini": 59.12,
+      "match": true
+    },
+    {
+      "key": "ga.55",
+      "claude": 59.39,
+      "gemini": 59.39,
+      "match": true
+    },
+    {
+      "key": "ga.56",
+      "claude": 59.66,
+      "gemini": 59.66,
+      "match": true
+    },
+    {
+      "key": "ga.57",
+      "claude": 59.93,
+      "gemini": 59.93,
+      "match": true
+    },
+    {
+      "key": "ga.58",
+      "claude": 60.22,
+      "gemini": 60.22,
+      "match": true
+    },
+    {
+      "key": "ga.59",
+      "claude": 60.48,
+      "gemini": 60.48,
+      "match": true
+    },
+    {
+      "key": "ga.60",
+      "claude": 60.75,
+      "gemini": 60.75,
+      "match": true
+    },
+    {
+      "key": "ga.61",
+      "claude": 61,
+      "gemini": 61,
+      "match": true
+    },
+    {
+      "key": "ga.62",
+      "claude": 61.25,
+      "gemini": 61.25,
+      "match": true
+    },
+    {
+      "key": "ga.63",
+      "claude": 61.5,
+      "gemini": 61.5,
+      "match": true
+    },
+    {
+      "key": "ga.64",
+      "claude": 61.73,
+      "gemini": 61.73,
+      "match": true
+    },
+    {
+      "key": "ga.65",
+      "claude": 61.97,
+      "gemini": 61.97,
+      "match": true
+    },
+    {
+      "key": "ga.66",
+      "claude": 62.21,
+      "gemini": 62.21,
+      "match": true
+    },
+    {
+      "key": "ga.67",
+      "claude": 62.44,
+      "gemini": 62.44,
+      "match": true
+    },
+    {
+      "key": "ga.68",
+      "claude": 62.67,
+      "gemini": 62.67,
+      "match": true
+    },
+    {
+      "key": "ga.69",
+      "claude": 62.88,
+      "gemini": 62.88,
+      "match": true
+    },
+    {
+      "key": "ga.70",
+      "claude": 63.11,
+      "gemini": 63.11,
+      "match": true
+    },
+    {
+      "key": "ga.71",
+      "claude": 63.34,
+      "gemini": 63.34,
+      "match": true
+    },
+    {
+      "key": "ga.72",
+      "claude": 63.58,
+      "gemini": 63.58,
+      "match": true
+    },
+    {
+      "key": "ga.73",
+      "claude": 63.83,
+      "gemini": 63.83,
+      "match": true
+    },
+    {
+      "key": "ga.74",
+      "claude": 64.06,
+      "gemini": 64.06,
+      "match": true
+    },
+    {
+      "key": "ga.75",
+      "claude": 64.26,
+      "gemini": 64.26,
+      "match": true
+    },
+    {
+      "key": "ga.76",
+      "claude": 64.46,
+      "gemini": 64.46,
+      "match": true
+    },
+    {
+      "key": "ga.77",
+      "claude": 64.64,
+      "gemini": 64.64,
+      "match": true
+    },
+    {
+      "key": "ga.78",
+      "claude": 64.83,
+      "gemini": 64.83,
+      "match": true
+    },
+    {
+      "key": "ga.79",
+      "claude": 65.02,
+      "gemini": 65.02,
+      "match": true
+    },
+    {
+      "key": "ga.80",
+      "claude": 65.22,
+      "gemini": 65.22,
+      "match": true
+    },
+    {
+      "key": "ga.81",
+      "claude": 65.42,
+      "gemini": 65.42,
+      "match": true
+    },
+    {
+      "key": "ga.82",
+      "claude": 65.61,
+      "gemini": 65.61,
+      "match": true
+    },
+    {
+      "key": "ga.83",
+      "claude": 65.83,
+      "gemini": 65.83,
+      "match": true
+    },
+    {
+      "key": "ga.84",
+      "claude": 66.04,
+      "gemini": 66.04,
+      "match": true
+    },
+    {
+      "key": "ga.85",
+      "claude": 66.25,
+      "gemini": 66.25,
+      "match": true
+    },
+    {
+      "key": "ga.86",
+      "claude": 66.46,
+      "gemini": 66.46,
+      "match": true
+    },
+    {
+      "key": "ga.87",
+      "claude": 66.67,
+      "gemini": 66.67,
+      "match": true
+    },
+    {
+      "key": "ga.88",
+      "claude": 66.88,
+      "gemini": 66.88,
+      "match": true
+    },
+    {
+      "key": "ga.89",
+      "claude": 67.13,
+      "gemini": 67.13,
+      "match": true
+    },
+    {
+      "key": "ga.90",
+      "claude": 67.4,
+      "gemini": 67.4,
+      "match": true
+    },
+    {
+      "key": "ga.91",
+      "claude": 67.65,
+      "gemini": 67.65,
+      "match": true
+    },
+    {
+      "key": "ga.92",
+      "claude": 67.87,
+      "gemini": 67.87,
+      "match": true
+    },
+    {
+      "key": "ga.93",
+      "claude": 68.16,
+      "gemini": 68.16,
+      "match": true
+    },
+    {
+      "key": "ga.94",
+      "claude": 68.32,
+      "gemini": 68.32,
+      "match": true
+    },
+    {
+      "key": "ga.95",
+      "claude": 68.48,
+      "gemini": 68.48,
+      "match": true
+    },
+    {
+      "key": "ga.96",
+      "claude": 68.64,
+      "gemini": 68.64,
+      "match": true
+    },
+    {
+      "key": "ga.97",
+      "claude": 68.8,
+      "gemini": 68.8,
+      "match": true
+    },
+    {
+      "key": "ga.98",
+      "claude": 68.96,
+      "gemini": 68.96,
+      "match": true
+    },
+    {
+      "key": "ga.99",
+      "claude": 69.11,
+      "gemini": 69.11,
+      "match": true
+    },
+    {
+      "key": "ga.100",
+      "claude": 69.24,
+      "gemini": 69.24,
+      "match": true
+    },
+    {
+      "key": "na.0",
+      "claude": 31.53,
+      "gemini": 31.53,
+      "match": true
+    },
+    {
+      "key": "na.1",
+      "claude": 33.47,
+      "gemini": 33.47,
+      "match": true
+    },
+    {
+      "key": "na.2",
+      "claude": 34.5,
+      "gemini": 34.5,
+      "match": true
+    },
+    {
+      "key": "na.3",
+      "claude": 35.2,
+      "gemini": 35.2,
+      "match": true
+    },
+    {
+      "key": "na.4",
+      "claude": 35.84,
+      "gemini": 35.84,
+      "match": true
+    },
+    {
+      "key": "na.5",
+      "claude": 36.29,
+      "gemini": 36.29,
+      "match": true
+    },
+    {
+      "key": "na.6",
+      "claude": 36.72,
+      "gemini": 36.72,
+      "match": true
+    },
+    {
+      "key": "na.7",
+      "claude": 37.1,
+      "gemini": 37.1,
+      "match": true
+    },
+    {
+      "key": "na.8",
+      "claude": 37.45,
+      "gemini": 37.45,
+      "match": true
+    },
+    {
+      "key": "na.9",
+      "claude": 37.79,
+      "gemini": 37.79,
+      "match": true
+    },
+    {
+      "key": "na.10",
+      "claude": 38.09,
+      "gemini": 38.09,
+      "match": true
+    },
+    {
+      "key": "na.11",
+      "claude": 38.41,
+      "gemini": 38.41,
+      "match": true
+    },
+    {
+      "key": "na.12",
+      "claude": 38.7,
+      "gemini": 38.7,
+      "match": true
+    },
+    {
+      "key": "na.13",
+      "claude": 38.98,
+      "gemini": 38.98,
+      "match": true
+    },
+    {
+      "key": "na.14",
+      "claude": 39.27,
+      "gemini": 39.27,
+      "match": true
+    },
+    {
+      "key": "na.15",
+      "claude": 39.55,
+      "gemini": 39.55,
+      "match": true
+    },
+    {
+      "key": "na.16",
+      "claude": 39.8,
+      "gemini": 39.8,
+      "match": true
+    },
+    {
+      "key": "na.17",
+      "claude": 40.05,
+      "gemini": 40.05,
+      "match": true
+    },
+    {
+      "key": "na.18",
+      "claude": 40.31,
+      "gemini": 40.31,
+      "match": true
+    },
+    {
+      "key": "na.19",
+      "claude": 40.56,
+      "gemini": 40.56,
+      "match": true
+    },
+    {
+      "key": "na.20",
+      "claude": 40.83,
+      "gemini": 40.83,
+      "match": true
+    },
+    {
+      "key": "na.21",
+      "claude": 41.11,
+      "gemini": 41.11,
+      "match": true
+    },
+    {
+      "key": "na.22",
+      "claude": 41.37,
+      "gemini": 41.37,
+      "match": true
+    },
+    {
+      "key": "na.23",
+      "claude": 41.65,
+      "gemini": 41.65,
+      "match": true
+    },
+    {
+      "key": "na.24",
+      "claude": 41.94,
+      "gemini": 41.94,
+      "match": true
+    },
+    {
+      "key": "na.25",
+      "claude": 42.25,
+      "gemini": 42.25,
+      "match": true
+    },
+    {
+      "key": "na.26",
+      "claude": 42.56,
+      "gemini": 42.56,
+      "match": true
+    },
+    {
+      "key": "na.27",
+      "claude": 42.89,
+      "gemini": 42.89,
+      "match": true
+    },
+    {
+      "key": "na.28",
+      "claude": 43.19,
+      "gemini": 43.19,
+      "match": true
+    },
+    {
+      "key": "na.29",
+      "claude": 43.47,
+      "gemini": 43.47,
+      "match": true
+    },
+    {
+      "key": "na.30",
+      "claude": 43.76,
+      "gemini": 43.76,
+      "match": true
+    },
+    {
+      "key": "na.31",
+      "claude": 44.05,
+      "gemini": 44.05,
+      "match": true
+    },
+    {
+      "key": "na.32",
+      "claude": 44.34,
+      "gemini": 44.34,
+      "match": true
+    },
+    {
+      "key": "na.33",
+      "claude": 44.65,
+      "gemini": 44.65,
+      "match": true
+    },
+    {
+      "key": "na.34",
+      "claude": 44.98,
+      "gemini": 44.98,
+      "match": true
+    },
+    {
+      "key": "na.35",
+      "claude": 45.3,
+      "gemini": 45.3,
+      "match": true
+    },
+    {
+      "key": "na.36",
+      "claude": 45.62,
+      "gemini": 45.62,
+      "match": true
+    },
+    {
+      "key": "na.37",
+      "claude": 45.94,
+      "gemini": 45.94,
+      "match": true
+    },
+    {
+      "key": "na.38",
+      "claude": 46.25,
+      "gemini": 46.25,
+      "match": true
+    },
+    {
+      "key": "na.39",
+      "claude": 46.57,
+      "gemini": 46.57,
+      "match": true
+    },
+    {
+      "key": "na.40",
+      "claude": 46.94,
+      "gemini": 46.94,
+      "match": true
+    },
+    {
+      "key": "na.41",
+      "claude": 47.31,
+      "gemini": 47.31,
+      "match": true
+    },
+    {
+      "key": "na.42",
+      "claude": 47.68,
+      "gemini": 47.68,
+      "match": true
+    },
+    {
+      "key": "na.43",
+      "claude": 48.04,
+      "gemini": 48.04,
+      "match": true
+    },
+    {
+      "key": "na.44",
+      "claude": 48.4,
+      "gemini": 48.4,
+      "match": true
+    },
+    {
+      "key": "na.45",
+      "claude": 48.76,
+      "gemini": 48.76,
+      "match": true
+    },
+    {
+      "key": "na.46",
+      "claude": 49.09,
+      "gemini": 49.09,
+      "match": true
+    },
+    {
+      "key": "na.47",
+      "claude": 49.44,
+      "gemini": 49.44,
+      "match": true
+    },
+    {
+      "key": "na.48",
+      "claude": 49.8,
+      "gemini": 49.8,
+      "match": true
+    },
+    {
+      "key": "na.49",
+      "claude": 50.16,
+      "gemini": 50.16,
+      "match": true
+    },
+    {
+      "key": "na.50",
+      "claude": 50.57,
+      "gemini": 50.57,
+      "match": true
+    },
+    {
+      "key": "na.51",
+      "claude": 50.92,
+      "gemini": 50.92,
+      "match": true
+    },
+    {
+      "key": "na.52",
+      "claude": 51.32,
+      "gemini": 51.32,
+      "match": true
+    },
+    {
+      "key": "na.53",
+      "claude": 51.69,
+      "gemini": 51.69,
+      "match": true
+    },
+    {
+      "key": "na.54",
+      "claude": 52.07,
+      "gemini": 52.07,
+      "match": true
+    },
+    {
+      "key": "na.55",
+      "claude": 52.48,
+      "gemini": 52.48,
+      "match": true
+    },
+    {
+      "key": "na.56",
+      "claude": 52.89,
+      "gemini": 52.89,
+      "match": true
+    },
+    {
+      "key": "na.57",
+      "claude": 53.3,
+      "gemini": 53.3,
+      "match": true
+    },
+    {
+      "key": "na.58",
+      "claude": 53.74,
+      "gemini": 53.74,
+      "match": true
+    },
+    {
+      "key": "na.59",
+      "claude": 54.13,
+      "gemini": 54.13,
+      "match": true
+    },
+    {
+      "key": "na.60",
+      "claude": 54.53,
+      "gemini": 54.53,
+      "match": true
+    },
+    {
+      "key": "na.61",
+      "claude": 54.9,
+      "gemini": 54.9,
+      "match": true
+    },
+    {
+      "key": "na.62",
+      "claude": 55.28,
+      "gemini": 55.28,
+      "match": true
+    },
+    {
+      "key": "na.63",
+      "claude": 55.66,
+      "gemini": 55.66,
+      "match": true
+    },
+    {
+      "key": "na.64",
+      "claude": 56.01,
+      "gemini": 56.01,
+      "match": true
+    },
+    {
+      "key": "na.65",
+      "claude": 56.37,
+      "gemini": 56.37,
+      "match": true
+    },
+    {
+      "key": "na.66",
+      "claude": 56.73,
+      "gemini": 56.73,
+      "match": true
+    },
+    {
+      "key": "na.67",
+      "claude": 57.08,
+      "gemini": 57.08,
+      "match": true
+    },
+    {
+      "key": "na.68",
+      "claude": 57.43,
+      "gemini": 57.43,
+      "match": true
+    },
+    {
+      "key": "na.69",
+      "claude": 57.75,
+      "gemini": 57.75,
+      "match": true
+    },
+    {
+      "key": "na.70",
+      "claude": 58.1,
+      "gemini": 58.1,
+      "match": true
+    },
+    {
+      "key": "na.71",
+      "claude": 58.45,
+      "gemini": 58.45,
+      "match": true
+    },
+    {
+      "key": "na.72",
+      "claude": 58.81,
+      "gemini": 58.81,
+      "match": true
+    },
+    {
+      "key": "na.73",
+      "claude": 59.18,
+      "gemini": 59.18,
+      "match": true
+    },
+    {
+      "key": "na.74",
+      "claude": 59.52,
+      "gemini": 59.52,
+      "match": true
+    },
+    {
+      "key": "na.75",
+      "claude": 59.82,
+      "gemini": 59.82,
+      "match": true
+    },
+    {
+      "key": "na.76",
+      "claude": 60.12,
+      "gemini": 60.12,
+      "match": true
+    },
+    {
+      "key": "na.77",
+      "claude": 60.39,
+      "gemini": 60.39,
+      "match": true
+    },
+    {
+      "key": "na.78",
+      "claude": 60.68,
+      "gemini": 60.68,
+      "match": true
+    },
+    {
+      "key": "na.79",
+      "claude": 60.97,
+      "gemini": 60.97,
+      "match": true
+    },
+    {
+      "key": "na.80",
+      "claude": 61.27,
+      "gemini": 61.27,
+      "match": true
+    },
+    {
+      "key": "na.81",
+      "claude": 61.57,
+      "gemini": 61.57,
+      "match": true
+    },
+    {
+      "key": "na.82",
+      "claude": 61.85,
+      "gemini": 61.85,
+      "match": true
+    },
+    {
+      "key": "na.83",
+      "claude": 62.18,
+      "gemini": 62.18,
+      "match": true
+    },
+    {
+      "key": "na.84",
+      "claude": 62.5,
+      "gemini": 62.5,
+      "match": true
+    },
+    {
+      "key": "na.85",
+      "claude": 62.82,
+      "gemini": 62.82,
+      "match": true
+    },
+    {
+      "key": "na.86",
+      "claude": 63.13,
+      "gemini": 63.13,
+      "match": true
+    },
+    {
+      "key": "na.87",
+      "claude": 63.44,
+      "gemini": 63.44,
+      "match": true
+    },
+    {
+      "key": "na.88",
+      "claude": 63.76,
+      "gemini": 63.76,
+      "match": true
+    },
+    {
+      "key": "na.89",
+      "claude": 64.13,
+      "gemini": 64.13,
+      "match": true
+    },
+    {
+      "key": "na.90",
+      "claude": 64.53,
+      "gemini": 64.53,
+      "match": true
+    },
+    {
+      "key": "na.91",
+      "claude": 64.9,
+      "gemini": 64.9,
+      "match": true
+    },
+    {
+      "key": "na.92",
+      "claude": 65.35,
+      "gemini": 65.35,
+      "match": true
+    },
+    {
+      "key": "na.93",
+      "claude": 65.92,
+      "gemini": 65.92,
+      "match": true
+    },
+    {
+      "key": "na.94",
+      "claude": 66.57,
+      "gemini": 66.57,
+      "match": true
+    },
+    {
+      "key": "na.95",
+      "claude": 67.22,
+      "gemini": 67.22,
+      "match": true
+    },
+    {
+      "key": "na.96",
+      "claude": 67.95,
+      "gemini": 67.95,
+      "match": true
+    },
+    {
+      "key": "na.97",
+      "claude": 68.68,
+      "gemini": 68.68,
+      "match": true
+    },
+    {
+      "key": "na.98",
+      "claude": 69.43,
+      "gemini": 69.43,
+      "match": true
+    },
+    {
+      "key": "na.99",
+      "claude": 70.13,
+      "gemini": 70.13,
+      "match": true
+    },
+    {
+      "key": "na.100",
+      "claude": 70.74,
+      "gemini": 70.74,
+      "match": true
+    },
+    {
+      "key": "stdMax",
+      "claude": 139,
+      "gemini": 139,
+      "match": true
+    },
+    {
+      "key": "inqTopWeight",
+      "claude": 1.2,
+      "gemini": 1.2,
+      "match": true
+    },
+    {
+      "key": "inqLowWeight",
+      "claude": 0.8,
+      "gemini": 0.8,
+      "match": true
+    },
+    {
+      "key": "inqMax.가",
+      "claude": 69.24,
+      "gemini": 69.24,
+      "match": true
+    },
+    {
+      "key": "inqMax.나",
+      "claude": 70.74,
+      "gemini": 70.74,
+      "match": true
+    },
+    {
+      "key": "sciBonusRate.가",
+      "claude": 0.01,
+      "gemini": 0.01,
+      "match": true
+    },
+    {
+      "key": "sciBonusRate.나",
+      "claude": 0.03,
+      "gemini": 0.03,
+      "match": true
+    },
+    {
+      "key": "korPoints",
+      "claude": 225,
+      "gemini": 225,
+      "match": true
+    },
+    {
+      "key": "mathPoints",
+      "claude": 360,
+      "gemini": 360,
+      "match": true
+    },
+    {
+      "key": "inqPoints",
+      "claude": 225,
+      "gemini": 225,
+      "match": true
+    }
+  ]
+}

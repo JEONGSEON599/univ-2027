@@ -99,6 +99,43 @@ describe('고려대 (2027 정시 수능 점수 산출 엑셀 2026-12-22)', () =>
   });
 });
 
+describe('서강대·한양대 군별 변환표 (2026-12-24 공지)', () => {
+  it('서강대: 나군 자연 / 다군 자유전공 표가 다름', () => {
+    // A형: 144.1 + 182 + (71.26+71.05)×0.6 + 99.5 + 10 = 520.986
+    const na = FORMULAS.sogang(sample, { name: 't', group: '나' });
+    expect(na.score).toBe(520.99);
+    expect(na.estimated).toEqual([]);
+    // A형: 144.1 + 182 + (68.85+68.08)×0.6 + 109.5 = 517.758
+    expect(FORMULAS.sogang(sample, { name: 't', group: '다' }).score).toBe(517.76);
+  });
+  it('한양대: 가군 과탐 1%, 나군 3%, 간호 가산 없음, 높은 과목 1.2 / 낮은 과목 0.8', () => {
+    // 131/139×250 + 140/139×400 + 탐구×250 + 98, 탐구(가) = (68.64×1.2 + 68.32×0.8)×1.01 / 138.48
+    const ga = FORMULAS.hanyang(sample, { name: 't', group: '가' });
+    expect(ga.score).toBe(986.33);
+    expect(ga.estimated).toEqual([]);
+    expect(FORMULAS.hanyang(sample, { name: 't', group: '나' }).score).toBe(981.82);
+    expect(FORMULAS.hanyang(sample, { name: 't', group: '가', variant: 'nursing' }).score).toBe(983.86);
+    const swapped = { ...sample, inq: [sample.inq[1], sample.inq[0]] as ScoreInput['inq'] };
+    expect(FORMULAS.hanyang(swapped, { name: 't', group: '가' }).score).toBe(986.33);
+  });
+});
+
+describe('성균관대 (2027 정시 수능 성적 반영방법 2026-12-28, p.10-11)', () => {
+  // 가변표 96→69.00 94→67.86, 고정표 68.61/67.70, 다군 68.24 (과탐 3% 가산 후), 나군 98.88/96.82
+  it.each([
+    ['ga_nat', '가', 679.17], // 131×0.75 + 140×2 + 136.86×1.5 + 127.5×0.75
+    ['ga_med', '가', 670.31], // 131×1.5 + 140×1.5 + 136.31 + 127.5
+    ['na_45_30', '나', 967.89], // 95×3 + 97×4.5 + 98.88×1.05 + 96.82×0.45 + 99
+    ['na_35_30', '나', 969.89], // 95×3 + 97×3.5 + 103.82 + 43.57 + 99×2
+    ['da_45_35', '다', 676.24], // 131×1.75 + 140×2.25 + 68.24 + 127.5×0.5
+    ['da_35_30', '다', 675.85], // 131×1.5 + 140×1.75 + 68.24×2.5 + 63.75
+  ] as const)('%s', (variant, group, score) => {
+    const r = FORMULAS.skku(sample, { name: 't', group, variant });
+    expect(r.score).toBe(score);
+    expect(r.estimated).toEqual([]);
+  });
+});
+
 describe('판정', () => {
   it('50%·70%컷이 있을 때 4단계', () => {
     const cut = { metric: 'converted' as const, cut50: 410, cut70: 408 };

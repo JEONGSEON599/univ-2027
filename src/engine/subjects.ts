@@ -19,8 +19,8 @@ const tables = conversions as unknown as Record<string, { status: string; table?
  * 대학 자체 탐구 변환점수.
  * 공식 변환표가 rules에 들어 있으면 그 값을, 없으면 응시 과목 표준점수를 추정치로 쓴다.
  */
-export function inqConverted(univId: string, inq: InqScore): { value: number; estimated: boolean } {
-  const t = tables[univId];
+export function inqConverted(tableId: string, inq: InqScore): { value: number; estimated: boolean } {
+  const t = tables[tableId];
   const row = t?.status === 'official' ? (t.table?.[inq.subject] ?? t.table?.['*']) : undefined;
   const v = row?.[String(inq.pct)];
   if (v !== undefined) return { value: v, estimated: false };

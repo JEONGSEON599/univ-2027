@@ -100,9 +100,10 @@ export function sogangScore(kor: number, math: number, inqConv: [number, number]
   return { a, b, best: Math.max(a, b) };
 }
 
-function sogang(s: ScoreInput): CalcResult {
+function sogang(s: ScoreInput, d: Department): CalcResult {
   const est = new Set<string>();
-  const c: [number, number] = [conv('sogang', s.inq[0], est), conv('sogang', s.inq[1], est)];
+  const table = d.group === '다' ? 'sogang_da' : 'sogang_na';
+  const c: [number, number] = [conv(table, s.inq[0], est), conv(table, s.inq[1], est)];
   const { a, b, best } = sogangScore(s.kor.std, s.math.std, c, s.engGrade, s.histGrade);
   const res = base(best, rules.sogang.scaleMax);
   res.estimated = [...est];
@@ -110,10 +111,12 @@ function sogang(s: ScoreInput): CalcResult {
   return res;
 }
 
-// ───────────────────────── 성균관대 (세부 산출식 미공개 → 추정) ─────────────────────────
+// ───────────────────────── 성균관대 ─────────────────────────
 type Area = 'kor' | 'math' | 'inq';
 interface SkkuVariant {
   basis: string;
+  /** 표준점수 반영 모집단위의 탐구 변환표 */
+  inqTable?: string;
   kor?: number;
   math?: number;
   inq?: number;
@@ -121,52 +124,55 @@ interface SkkuVariant {
   best?: { areas: string[]; weights: number[] };
   inqCount: number;
 }
-// 영어 자체 변환점수표는 요강에 없음 → 추정표 (만점 대비 비율)
-const SKKU_ENG_EST = [1, 0.97, 0.92, 0.84, 0.74, 0.62, 0.48, 0.32, 0.16];
 
+/** 공지 기준: 각 연산마다 소수점 셋째 자리에서 반올림 */
 function skku(s: ScoreInput, d: Department): CalcResult {
   const R = rules.skku;
   const v = (R.variants as Record<string, SkkuVariant>)[d.variant ?? 'ga_nat'];
-  const est = new Set<string>(['성균관대 영역별 세부 산출식·영어 변환점수는 수능 후 공지 예정: 만점 대비 비율로 추정']);
-  const pctBased = v.basis === '백분위';
-  const inqVals = s.inq.map((i) => (pctBased ? i.pct : conv('skku', i, est)));
-  const inqNorm =
-    v.inqCount === 1 ? Math.max(...inqVals) / 100 : (inqVals[0] + inqVals[1]) / 200;
-  const norm: Record<Area, number> = {
-    kor: pctBased ? s.kor.pct / 100 : s.kor.std / 200,
-    math: pctBased ? s.math.pct / 100 : s.math.std / 200,
-    inq: inqNorm,
+  const est = new Set<string>();
+  const inq = s.inq
+    .map((i) => r2((v.inqTable ? conv(v.inqTable, i, est) : i.pct) * (isScience(i.subject) ? 1 + R.sciBonusRate : 1)))
+    .sort((a, b) => b - a);
+  const full = v.inqTable ? 200 : 100; // 영역별 기준 만점
+  /** 영역 점수 × (반영비율 × 10 / 기준 만점) */
+  const part = (a: Area, w: number) => {
+    if (a !== 'inq') return r2((v.inqTable ? s[a].std : s[a].pct) * ((w * 10) / full));
+    if (!v.inqTable) return r2(inq[0] * R.inqPctWeights[0] * (w / 10)) + r2(inq[1] * R.inqPctWeights[1] * (w / 10));
+    return v.inqCount === 1 ? r2(inq[0] * (w / 10)) : r2(r2(inq[0] + inq[1]) * ((w * 10) / full));
   };
-  let total = g(SKKU_ENG_EST, s.engGrade) * v.eng;
-  const fixed: Area[] = ['kor', 'math', 'inq'];
-  for (const a of fixed) if (v[a] !== undefined) total += norm[a] * (v[a] as number);
+  let total = r2(g(v.inqTable ? R.engStd : R.engPct, s.engGrade) * ((v.eng * 10) / full));
+  for (const a of ['kor', 'math', 'inq'] as Area[]) if (v[a] !== undefined) total += part(a, v[a] as number);
   if (v.best) {
-    const sorted = (v.best.areas as Area[]).map((a) => norm[a]).sort((x, y) => y - x);
-    total += sorted[0] * v.best.weights[0] + sorted[1] * v.best.weights[1];
+    const [x, y] = v.best.areas as Area[];
+    const [hi, lo] = v.best.weights;
+    total += Math.max(part(x, hi) + part(y, lo), part(x, lo) + part(y, hi));
   }
-  const score = total * 10 - g(R.histDeduct, s.histGrade);
-  const res = base(score, R.scaleMax);
+  const res = base(total - g(R.histDeduct, s.histGrade), R.scaleMax);
   res.estimated = [...est];
-  res.notes.push('과탐(최대 5%)·미적분(최대 3%) 가산점은 세부 기준 미공개로 반영하지 않았습니다.');
   return res;
 }
 
-// ───────────────────────── 한양대 (세부 산출식 미공개 → 추정) ─────────────────────────
-function hanyang(s: ScoreInput): CalcResult {
+// ───────────────────────── 한양대 ─────────────────────────
+function hanyang(s: ScoreInput, d: Department): CalcResult {
   const R = rules.hanyang;
-  const est = new Set<string>(['한양대 세부 산출식·탐구 가산점은 수능 후 공지 예정: 만점 대비 비율로 추정']);
+  const g2 = d.group as '가' | '나'; // 자연계열은 가·나군만 선발
+  const est = new Set<string>();
   const w = R.natWeights;
-  const inq = (conv('hanyang', s.inq[0], est) + conv('hanyang', s.inq[1], est)) / 200;
+  const bonus = d.variant === 'nursing' ? 0 : R.sciBonusRate[g2];
+  const [low, top] = s.inq
+    .map((i) => conv(g2 === '가' ? 'hanyang_ga' : 'hanyang_na', i, est) * (isScience(i.subject) ? 1 + bonus : 1))
+    .sort((a, b) => a - b);
+  const inq = (top * R.inqTopWeight + low * R.inqLowWeight) / (R.inqMax[g2] * 2);
   const histDeduct = Math.max(0, s.histGrade - R.histFullUntilGradeNat) * R.histDeductPerGrade;
   const score =
-    (s.kor.std / 200) * w.kor * 10 +
-    (s.math.std / 200) * w.math * 10 +
+    (s.kor.std / R.stdMax) * w.kor * 10 +
+    (s.math.std / R.stdMax) * w.math * 10 +
     inq * w.inq * 10 +
     g(R.engScoreNat, s.engGrade) -
     histDeduct;
   const res = base(score, R.scaleMax);
   res.estimated = [...est];
-  res.notes.push('수능 90% + 학생부종합평가 10% 중 수능(1000점 환산)만 계산했습니다.');
+  res.notes.push('수능 90% + 학생부종합평가 10% 중 수능만 1,000점 만점으로 계산했습니다(전형 총점 900점 기준은 ×0.9).');
   return res;
 }
 
@@ -174,7 +180,7 @@ export const FORMULAS: Record<string, (s: ScoreInput, d: Department) => CalcResu
   snu,
   yonsei,
   korea: (s) => korea(s),
-  sogang: (s) => sogang(s),
+  sogang,
   skku,
-  hanyang: (s) => hanyang(s),
+  hanyang,
 };
